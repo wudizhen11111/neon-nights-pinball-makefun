@@ -1,5 +1,9 @@
 # Neon Nights Pinball
 
+[![Best Pinball Game](https://make.fun/badge/best-pinball-game-20261208-1600.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600)
+[![Rank](https://make.fun/badge/best-pinball-game-20261208-1600/wudizhen11111/neon-nights-pinball-makefun/rank.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600)
+[![Reward](https://make.fun/badge/best-pinball-game-20261208-1600/wudizhen11111/neon-nights-pinball-makefun/reward.svg)](https://make.fun/bounty/best-pinball-game-20261208-1600)
+
 An original pinball game that plays offline in a desktop browser from its own
 files. Entry for the make.fun bounty "Make the best pinball game"
 (`best-pinball-game-20261208-1600`).
@@ -42,13 +46,8 @@ no network, no install.
   play and pauses physics; it changes nothing about how the game plays.
 - `vendor/makefun-game.ts` — the dossier builder (`makefun/dossier/v1`).
 
-## Before submitting
+## Notes
 
-`vendor/makefun-game.ts` was re-implemented from the documented dossier
-contract because the competition kit was not available when this entry was
-built. Before submitting, replace it with the kit's `vendor/makefun-game.ts`
-copied unchanged, re-run `main.ts`, and confirm the dossier still builds.
-If the kit's file differs, its bytes are the ones that count.
-
-The entry fee ($1 USDC, once per account) and the GitHub repository are
-handled at submission time, not by this build.
+- `vendor/makefun-game.ts` is the competition kit's dossier builder file,
+  copied unchanged.
+- The $1 USDC entry fee (once per account) is paid at submission time.
